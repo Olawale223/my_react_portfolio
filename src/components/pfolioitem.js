@@ -31,12 +31,12 @@ const portfolioData = [
         url: "https://new-webstore-phi.vercel.app/#/",
         category: "Website Development template for sale"
     },
-    // {
-    //     image: portfolio3,
-    //     title: "Contact Trace",
-    //     url: "https://www.figma.com/design/8LZ3Uweag1uyskf4vb90J5/APP---Contact-Trace?node-id=73-4094&t=y1O90M8uXRTFXLEO-1",
-    //     category: "UI/UX Design"
-    // },
+    {
+        image: portfolio3,
+        title: "Setto X {in development}",
+        url: "https://dev.settox.com/",
+        category: "QA - QC Testing"
+    },
         // {
         //     image: portfolio4,
         //     title: "Oga Repair",

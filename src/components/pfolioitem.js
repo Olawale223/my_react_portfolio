@@ -22,7 +22,7 @@ const portfolioData = [
     {
         image: portfolio6,
         title: "Oga Repair",
-        url: "https://https://ogarepair.com/",
+        url: "https://ogarepair.com/",
         category: "QA - QC Testing"
     },
     {
